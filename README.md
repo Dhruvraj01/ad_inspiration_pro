@@ -2,7 +2,7 @@
 
 **Local-first YouTube in-stream ad capture and 4K MP4 muxing utility for Windows and Chromium browsers.**
 
-**Homepage & Pricing:** [adinspirationpro.vercel.app](https://adinspirationpro.vercel.app) &middot; **Guides:** [/blog](https://adinspirationpro.vercel.app/blog) &middot; **Latest Download:** [v2.5.0 Release](https://github.com/Dhruvraj01/ad_inspiration_pro/releases/latest)
+**Homepage & Pricing:** [adinspirationpro.vercel.app](https://adinspirationpro.vercel.app) &middot; **Guides:** [/blog](https://adinspirationpro.vercel.app/blog) &middot; **Latest Download:** [v2.5.0 Release](https://github.com/Dhruvraj01/ad_inspiration_pro/releases/tag/v2.5.0)
 
 ---
 
@@ -20,7 +20,7 @@ Because downloaded assets live strictly inside your local filesystem and compani
 
 ## Installation (Windows 10 / Windows 11)
 
-1. Download **`YT_Ad_Inspiration_Pro.zip`** from the [**Latest Release**](https://github.com/Dhruvraj01/ad_inspiration_pro/releases/latest).
+1. Download [**`YT_Ad_Inspiration_Pro.zip`** (`v2.5.0`)](https://github.com/Dhruvraj01/ad_inspiration_pro/releases/download/v2.5.0/YT_Ad_Inspiration_Pro.zip) directly from the [**Releases Page**](https://github.com/Dhruvraj01/ad_inspiration_pro/releases/tag/v2.5.0).
 2. Extract the archive to a permanent folder (for example `C:\Tools\YT_Ad_Inspiration_Pro`). Keep `bin\ffmpeg.exe` alongside `1_START_APP.exe`.
 3. Double-click **`1_START_APP.exe`** to start the silent background companion engine.
    > **Note on Windows SmartScreen:** Unsigned standalone executables trigger a standard SmartScreen prompt on first launch. Select **More info &rarr; Run anyway**.
